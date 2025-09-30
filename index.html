@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digitális Képkeret</title>
+  </head>
+  <body class="dark-mode">
+    <div id="app">
+      <h1>Digitális Képkeret</h1>
+      <form id="form">
+        <label for="url">A kép URL:</label>
+        <input type="url" id="url" name="url"><br><br>
+
+        <label for="imageWidth">A kép szélessége</label>
+        <input type="number" id="imageWidth"><br><br>
+        
+        <label for="borderWidth">A képkeret vastagsága:</label>
+        <input type="number" id="borderWidth"><br><br>
+        
+        <label for="borderColor">A képkeret színe:</label>
+        <input type="color" id="borderColor" value="#8b4513"><br><br>
+        
+        <input type="submit" value="Mehet">
+      </form>
+      <div id="container">
+        <div id="photo">
+          <img id="image" src="">
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+    <footer class="text-center mt-5">
+        <p>Simon Benjámin 13/D</p>
+        <button id="footercolor" class="btn btn-secondary">Sötét/Világos mód</button>
+    </footer>
+  </body>
+</html>
